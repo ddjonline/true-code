@@ -2,7 +2,7 @@
 
 A rubric for spotting code worth calling "good," plus an agent skill that applies it when reviewing or cleaning up code.
 
-- [TRUE_Code.md](TRUE_Code.md): the essay behind the rubric
+- [TRUE_Code.md](TRUE_Code.md): the background behind the rubric
 - [skill/true-code/SKILL.md](skill/true-code/SKILL.md): the agent skill
 
 ## The idea
