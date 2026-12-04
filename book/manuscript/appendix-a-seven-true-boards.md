@@ -22,7 +22,7 @@ When the demo code was reviewed for this book (Appendix B), all seven good examp
 - **Thoughtful.** Two operations, two methods. Named constants. No dial to set wrong.
 - **Reliable.** The unknown-mode state from the bad version cannot exist.
 - **Understandable.** `celsiusToFahrenheit(reading)` needs no comment.
-- **Evaluated.** Freezing and boiling points anyone can check from memory, plus a round trip test that checks the two methods agree.
+- **Evaluated.** Freezing and boiling points anyone can check from memory, plus a round-trip test that checks the two methods agree.
 
 ## JavaScript: percentage discount
 

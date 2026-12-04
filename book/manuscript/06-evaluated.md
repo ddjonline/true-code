@@ -246,7 +246,7 @@ describe("shippingCost", () => {
 
 Read just the test names, top to bottom: "waives shipping for members," "charges a flat fee below the free-shipping threshold," "waives shipping at or above the threshold," "rejects a negative subtotal." That's the business rule, in plain English. A product manager could read it and tell you whether it's right. The third test uses exactly `5000`, the boundary, so the `>=` decision is now checked, not just written down.
 
-Notice that the second test is almost identical to the bad version's only test, `1000, false` gives `500`. The bad test wasn't wrong. It was just alone.
+Notice that the second test is almost identical to the bad version's only test: `1000, false` gives `500`. The bad test wasn't wrong. It was just alone.
 
 ## The test that isn't there
 
@@ -287,7 +287,7 @@ class TemperatureConverterTest {
 }
 ```
 
-The test values aren't random. Freezing and boiling are the two points anyone can verify from memory, so a reader can check the tests themselves without a calculator. The round trip test is a clever, cheap one: whatever the formulas are, converting there and back should give you what you started with. It doesn't care *how* the conversion works, only that the two methods agree with each other. That's testing behavior, not implementation. And every comparison uses a tolerance (`0.0001`), because floating-point math rarely lands exactly on the number you expect.
+The test values aren't random. Freezing and boiling are the two points anyone can verify from memory, so a reader can check the tests themselves without a calculator. The round-trip test is a clever, cheap one: whatever the formulas are, converting there and back should give you what you started with. It doesn't care *how* the conversion works, only that the two methods agree with each other. That's testing behavior, not implementation. And every comparison uses a tolerance (`0.0001`), because floating-point math rarely lands exactly on the number you expect.
 
 There's no test for an "unknown mode," because there's no such thing anymore. The best test for a bad state is sometimes not needing one.
 

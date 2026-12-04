@@ -1,6 +1,6 @@
 # Preface
 
-This book started life as a short essay. I wrote it to get a nagging idea out of my head: that the way an experienced woodworker sizes up a board has a lot in common with the way an experienced developer sizes up a piece of code. The essay was meant to be a few pages. It kept growing, mostly because every time I made a claim, someone (often me) asked, "show me." This is my attempt to show you.
+This book started life as a short essay. I wrote it to get a nagging idea out of my head: that the way an experienced woodworker sizes up a board has a lot in common with the way an experienced developer sizes up a piece of code. The essay was meant to be a few pages. It kept growing, mostly because every time I made a claim, someone (often me) asked, "Show me." This is my attempt to show you.
 
 The essay put forward four ideas, which I call T.R.U.E.: code that is **Thoughtful**, **Reliable**, **Understandable**, and **Evaluated**. The ideas have not changed much in the move from essay to book. What has changed is that each one now comes with real code next to it, so you can see the difference instead of taking my word for it.
 

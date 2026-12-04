@@ -72,7 +72,7 @@ Here is what the six questions turn up in `calcCost`, one at a time. I'm not usi
 
 **What if it fails halfway?** There's only one step. *Not applicable.*
 
-Three of the six questions found something, three didn't, and that took a few minutes. Notice that the questions which found nothing still did useful work: they told you the function is pure and stateless, which is something you now *know* about it rather than assume.
+Three of the six questions found something, three didn't, and that took a few minutes. Notice that the questions that found nothing still did useful work: they told you the function is pure and stateless, which is something you now *know* about it rather than assume.
 
 ## Look for knots
 

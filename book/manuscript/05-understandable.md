@@ -20,7 +20,7 @@ First, a fair question: understandable to whom?
 
 Not to the author, who understands everything on the day they write it. Not to the most brilliant person on the team either. My yardstick is the average experienced developer who is new to this code, reading it without the author in the room. If that person can follow it, it is understandable enough.
 
-That yardstick rules out two common excuses. "It's obvious to me" doesn't count, because you are the one person who isn't new to it. And "any good developer could figure it out" doesn't count either, because the question isn't whether they *could*, it's how long it takes and how likely they are to get it right.
+That yardstick rules out two common excuses. "It's obvious to me" doesn't count, because you are the one person who isn't new to it. And "any good developer could figure it out" doesn't count either, because the question isn't whether they *could*. It's how long it takes and how likely they are to get it right.
 
 ## The implicit side: code that explains itself
 

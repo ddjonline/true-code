@@ -27,7 +27,7 @@ demo/
     bad/    code with deliberate flaws, one or more per lens
 ```
 
-The files are deliberately small and self-contained so each pair isolates a narrow set of signals. The bad versions are realistic rather than nonsense: they compile and run, but they contain the kinds of flaws the book is about: swallowed errors, plausible-but-wrong defaults, vague names, magic numbers with no recorded "why," untested behavior, and tests that cannot fail.
+The files are deliberately small and self-contained so each pair isolates a narrow set of signals. The bad versions are realistic rather than nonsense. They compile and run, but they contain the kinds of flaws the book is about: swallowed errors, plausible-but-wrong defaults, vague names, magic numbers with no recorded "why," untested behavior, and tests that cannot fail.
 
 ## The answer key
 
@@ -75,7 +75,7 @@ That's a good result, and I want to be careful about what it does and doesn't me
 
 ## Checking it yourself
 
-The repository includes a small test harness that checks the demo code and the skill document are in the shape the book describes.
+The repository includes a small test harness that checks that the demo code and the skill document are in the shape the book describes.
 
 On Linux or macOS:
 
@@ -113,4 +113,4 @@ The demo files are the source of truth. Every listing in this book is quoted ver
 4. Update the matching entry in `book/examples-guide.md`.
 5. Update every listing in `book/manuscript/` that quotes the file, and any line references in the surrounding prose.
 
-The same goes for the skill. Chapter 8 quotes `skill/true-code/SKILL.md` in full (Listing 8.1). If the skill changes, copy the new version into that listing, and check the rules the chapter quotes and its section-by-section map still match.
+The same goes for the skill. Chapter 8 quotes `skill/true-code/SKILL.md` in full (Listing 8.1). If the skill changes, copy the new version into that listing, and check that the rules the chapter quotes and its section-by-section map still match.

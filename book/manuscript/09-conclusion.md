@@ -34,7 +34,7 @@ And alongside them, the two warnings that run through every chapter:
 
 If you want to keep practicing, the demo code is there for exactly that. Review a file, write down what you see, and compare it with the answer key. Then review some real code, yours or your team's, with the questions from Chapter 7. Keep your own list of the knots that bite you. In a year, that list will be worth more than this book.
 
-If you work with an AI coding assistant, take the skill from Chapter 8, adjust it to your team, and run it as a final review pass. It's not a substitute for your own eye. But it is a useful second reader, and the habit of asking it, "what would you be nervous about here?" is the same habit this book has been trying to build in people.
+If you work with an AI coding assistant, take the skill from Chapter 8, adjust it to your team, and run it as a final review pass. It's not a substitute for your own eye. But it is a useful second reader, and the habit of asking it "what would you be nervous about here?" is the same habit this book has been trying to build in people.
 
 ## An invitation
 

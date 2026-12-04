@@ -226,7 +226,7 @@ A few disclaimers, because "be thoughtful" can be bent into some unhelpful shape
 
 **It does not mean endless deliberation.** A team that spends three weeks debating a decision that takes ten minutes to reverse is just slow (and the meeting invites are multiplying). Save the careful thought for what would be expensive or hard to undo: data formats, public APIs, database schemas, anything other teams will build on. A variable name can be changed later. A field that a hundred other services depend on, much less so.
 
-**It does not mean building for every future you can imagine.** Overbuilding usually comes from never deciding what the problem really is, so you cover every possibility instead. If the Java converter had grown a `TemperatureUnit` enum, a `ConversionStrategy` interface, and a registry of converters to support Kelvin "someday," it would have been harder to read, harder to test, and no more correct. When a design feels heavy, the most useful question is often, "what problem were we actually trying to solve?" If nobody can answer it in a sentence, that is the finding.
+**It does not mean building for every future you can imagine.** Overbuilding usually comes from never deciding what the problem really is, so you cover every possibility instead. If the Java converter had grown a `TemperatureUnit` enum, a `ConversionStrategy` interface, and a registry of converters to support Kelvin "someday," it would have been harder to read, harder to test, and no more correct. When a design feels heavy, the most useful question is often, "What problem were we actually trying to solve?" If nobody can answer it in a sentence, that is the finding.
 
 ## Questions to carry
 
