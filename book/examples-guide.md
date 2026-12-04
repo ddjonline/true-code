@@ -128,8 +128,10 @@ missing handling of empty/weird/huge input, and panics at the boundary. The
 
 **Boundary validation (money, so higher stakes):**
 - JavaScript (`bad/calc.mjs:2-3`): `p <= 0` returns `0`, `d` unvalidated. Good
-  (`good/applyDiscount.mjs`) throws `RangeError` on negative/non-finite/out-of-
-  range input.
+  (`good/applyDiscount.mjs`) throws `RangeError` on negative/non-integer/out-of-
+  range input and rounds savings to a whole minor unit.
+- Rust (`good/lib.rs`) also returns `Err(DivisionError::Overflow)` for
+  `i64::MIN / -1`, the one other input where integer division panics.
 - Kotlin (`bad/Parse.kt:6`): `x!!` NPE / `toInt()` crash aborts the whole list.
   Good (`good/ParseIntegers.kt`) returns a `ParseResult` carrying both the valid
   values and the invalid positions.
@@ -226,6 +228,8 @@ fixture changes:
 2. Update `../test/expected-findings.md` to match the new planted flaw.
 3. Re-run `../test/run.sh` to confirm the corpus is still valid.
 4. Update the affected §3 entry here.
+5. Update every listing in `manuscript/` that quotes the file (search for its
+   path), plus any line references in the surrounding prose.
 
 The review is a judgment call, not a script; the answer key records *which
 lens and concern* should surface, not the exact wording.
