@@ -260,6 +260,8 @@ def split_title(h1: str) -> tuple[str, str]:
 def load_chapters() -> list[dict]:
     chapters = []
     for path in sorted(glob.glob(os.path.join(MANUSCRIPT, "*.md"))):
+        if os.path.basename(path) in ("appendix-a-seven-true-boards.md", "appendix-b-about-the-examples.md"):
+            continue
         md = open(path, encoding="utf-8").read()
         h1 = re.search(r"^#\s+(.*)$", md, re.M).group(1).strip()
         label, title = split_title(h1)
