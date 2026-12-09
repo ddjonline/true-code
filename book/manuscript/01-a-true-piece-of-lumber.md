@@ -24,6 +24,8 @@ The honest answer is that "good" is harder to define than we like to admit. What
 
 ## Reading a board
 
+Go into any home improvement store on a busy weekend and you will see people picking through the stacks of lumber. Most of the boards in a bundle are straight, with only a few obviously crooked ones, and those crooked ones are easy to set aside. Some shoppers grab boards without a second look. Others take their time, inspecting each one from several angles before choosing. Those careful woodworkers are looking for "true" boards.
+
 If you have spent any time around woodworking, you may have heard a board described as "true." It is a semi-nebulous term, but it generally means a board that is better than its peers, often from the very same tree.
 
 A true board is straight, and a good woodworker can tell it will *stay* that way by looking at its grain pattern, feeling its weight, and noting that it is evenly dried and free of knots. They are not guessing. They have watched hundreds of boards go onto decks and have seen which ones were still flat ten years later and which ones cupped by the second summer. Their eye is trained by the boards that failed as much as by the ones that held up.
