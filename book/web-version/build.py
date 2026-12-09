@@ -589,7 +589,7 @@ TEMPLATE = """<!DOCTYPE html>
       <ol>{contents}</ol>
     </section>
 {sections}
-    <footer class="colophon">{title} · {author} · Generated from <code>book/manuscript/</code></footer>
+    <footer class="colophon">{title} · {author}<br>© 2026 {author}. Licensed under the Apache License, Version 2.0.</footer>
   </div>
 </main>
 </body>
